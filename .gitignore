@@ -4,3 +4,4 @@
 *.xls
 __pycache__/
 .venv/
+.idea/
